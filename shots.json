@@ -1,0 +1,6 @@
+[
+  { "name": "1-encounter.png", "query": "?shot=encounter&seed=8627" },
+  { "name": "2-return.png", "query": "?shot=return&seed=8627" },
+  { "name": "3-end.png", "query": "?shot=end&seed=8627" },
+  { "name": "4-start.png", "query": "?shot=start&seed=8627" }
+]
